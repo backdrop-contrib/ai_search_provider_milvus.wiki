@@ -1,5 +1,3 @@
-## AI Search Provider Milvus
-
 Store AI Search embeddings in a Milvus server or Zilliz Cloud. Backdrop sends vectors to the service and retrieves similar content for semantic searches.
 
 ## Requirements and setup
